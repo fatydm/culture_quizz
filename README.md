@@ -1,46 +1,15 @@
-Teste le quizz ici : **https://culture-quizz.vercel.app/**
+# Culture Quizz · Quinze secondes par question
 
+[Jouer](https://culture-quizz.vercel.app/) · [Étude de cas](https://fatydm.github.io/fatydm.portfolio/projets/culture_quizz/)
 
-**CULTURE_QUIZZ 🎓📝**
-Ce projet a été réalisé en groupe dans le cadre de ma formation de reconversion professionnelle.
+**Projet d’équipe · HTML, CSS et JavaScript**
 
-**Description du projet:**
-**Culture_Quizz** est une application de quiz interactive développée avec **HTML, CSS et JavaScript**.
-Elle permet aux utilisateur·ices de répondre à une série de questions et d’évaluer leurs connaissances en temps réel, 
-avec un retour immédiat sur leurs réponses ou un récapitulatif à la fin du quiz. ✅
+Pour ce quiz de culture générale, j’ai travaillé sur le chronomètre, la fin de partie et l’affichage mobile.
 
--------------------------------------------------------------------------------------------------------------------------------
+## Le défi du chronomètre
 
-**Objectifs pédagogiques** 🎯
-**1. Maîtriser les fondamentaux du développement web 💻**
-  - Manipulation du DOM pour afficher dynamiquement les questions et réponses 🏗️
-  - Gestion des événements (click) pour interagir avec le quiz 👆
-  - Logique conditionnelle et fonctions pour vérifier les réponses et calculer le score 🧠
-  - Gestion des états multiples (réponses sélectionnées, progression, réinitialisation) 🔄
+Que se passe-t-il si on répond avant la fin des quinze secondes ? Avant de lancer le compte à rebours suivant, j’arrête le précédent pour éviter que deux compteurs tournent en parallèle.
 
-**2. Gérer les données avec JavaScript 🗂️**
-  - Utilisation de tableaux et objets pour stocker les questions et réponses 📊
-  - Découverte du localStorage pour conserver le score ou les informations sur l’utilisateur 💾
+À la fin du temps imparti, la bonne réponse et son explication apparaissent. Pour rejouer, les questions sont mélangées et le score revient à zéro sans recharger la page.
 
-**3. Styliser l’application avec CSS 🎨**
-  - Mise en page responsive avec Flexbox 📐
-  - Effets visuels avec pseudo-classes (:hover, :disabled) ✨
-  - Ajout dynamique de classes pour indiquer les bonnes réponses ✅
-
-**4. Débogage et gestion d’erreurs 🐞**
-  - Utilisation des outils du navigateur (console, inspection DOM) pour analyser et corriger le code 🔍
-
-**5. S’initier à la gestion de projet 📆**
-  - Méthodes Agile : planification, stand-up meetings, rétrospectives ⏱️
-  - Outils de suivi : Kanban, Git et GitHub (branches, pull requests) 🌐
-
-**6. [Bonus] Déploiement 👩🏽‍💻**
-  - Possibilité de déployer le quiz sur GitHub Pages pour obtenir des retours réels d’utilisateurs 🌟
-
--------------------------------------------------------------------------------------------------------------------------------
-
-**Technologies utilisées 🛠️**
-  - HTML / CSS
-  - JavaScript (Vanilla JS)
-  - Git & GitHub (versioning)
-  - Optionnel : GitHub Pages (déploiement) 🚀
+[Explorer la logique du jeu](./game.js)
